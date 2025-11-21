@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aim Trainer 🎯</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Aim Trainer 🎯</h1>
+
+        <div id="initialSetup">
+            <div class="score-container">
+                <div id="highScoreDisplay" class="info-panel">
+                    **REKOR TERTINGGI (<span id="currentTimeDisplay">10s</span>):** <span id="highScoreValue">0</span> POIN
+                </div>
+            </div>
+
+            <div class="time-options">
+                <p>Pilih Durasi:</p>
+                <button data-time="10" class="selected">10 DETIK</button>
+                <button data-time="30">30 DETIK</button>
+                <button data-time="60">60 DETIK</button>
+                <button data-time="120">120 DETIK</button>
+            </div>
+            
+            <button id="startButton">START GAME</button>
+            <p id="gameMessage">Pilih waktu dan tekan **START GAME**.</p>
+        </div>
+        <div id="activeGameDisplay" class="game-display-hidden"> <div class="header-panel">
+                <div class="info-panel">
+                    <p>POIN: <span id="scoreValue">0</span></p>
+                </div>
+                <div class="info-panel timer-display">
+                    <p>WAKTU TERSISA: <span id="timerValue">10.0</span>s</p>
+                </div>
+            </div>
+            
+            <div id="gameArea">
+                <div id="countdownOverlay">
+                    <p id="countdownText"></p>
+                </div>
+            </div>
+            
+            <div id="finalResult"></div>
+            <button id="resetButton">MAIN LAGI</button>
+        </div>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
